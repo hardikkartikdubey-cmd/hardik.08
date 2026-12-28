@@ -1,0 +1,19 @@
+# Compiled executables
+*.out
+*.exe
+calculator
+matrix_operations
+student_management
+banking_system
+Task1_Calculator/calculator
+Task2_MatrixOperations/matrix_operations
+Task3_StudentManagement/student_management
+Task4_BankingSystem/banking_system
+
+# Object files
+*.o
+
+# Generated data files
+*.dat
+*.tmp
+*.bin
